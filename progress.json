@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T03:50:13.379Z",
+  "generated_at": "2026-12-03T03:52:46.652Z",
   "items": {
     "problem:3": {
       "kind": "problem",
@@ -13,6 +13,84 @@
       "last_pushed_at": "2026-12-03T03:50:06.197Z",
       "language": "python",
       "lines": 7
+    },
+    "problem:116": {
+      "kind": "problem",
+      "id": "116",
+      "title": "Derivative of a Polynomial",
+      "difficulty": "easy",
+      "category": "Calculus",
+      "url": "https://www.deep-ml.com/problems/116",
+      "path": "problems/0116-derivative-of-a-polynomial",
+      "first_solved_at": "2026-06-29T08:40:49.652Z",
+      "last_pushed_at": "2026-06-29T08:40:49.652Z",
+      "language": "python",
+      "lines": 6
+    },
+    "problem:309": {
+      "kind": "problem",
+      "id": "309",
+      "title": "Product Rule for Derivatives",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/309",
+      "path": "problems/0309-product-rule-for-derivatives",
+      "first_solved_at": "2026-06-29T09:20:51.018Z",
+      "last_pushed_at": "2026-06-29T09:20:51.018Z",
+      "language": "python",
+      "lines": 56
+    },
+    "problem:312": {
+      "kind": "problem",
+      "id": "312",
+      "title": "Quotient Rule for Derivatives",
+      "difficulty": "medium",
+      "category": "Calculus",
+      "url": "https://www.deep-ml.com/problems/312",
+      "path": "problems/0312-quotient-rule-for-derivatives",
+      "first_solved_at": "2026-06-29T09:21:39.204Z",
+      "last_pushed_at": "2026-06-29T09:21:39.204Z",
+      "language": "python",
+      "lines": 34
+    },
+    "problem:308": {
+      "kind": "problem",
+      "id": "308",
+      "title": "Gradient Direction and Magnitude",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/308",
+      "path": "problems/0308-gradient-direction-and-magnitude",
+      "first_solved_at": "2026-06-29T09:34:38.219Z",
+      "last_pushed_at": "2026-06-29T09:34:38.219Z",
+      "language": "python",
+      "lines": 33
+    },
+    "problem:215": {
+      "kind": "problem",
+      "id": "215",
+      "title": "Partial Derivatives of Multivariable Functions",
+      "difficulty": "medium",
+      "category": "Calculus",
+      "url": "https://www.deep-ml.com/problems/215",
+      "path": "problems/0215-partial-derivatives-of-multivariable-functions",
+      "first_solved_at": "2026-06-29T09:38:04.584Z",
+      "last_pushed_at": "2026-06-29T09:38:04.584Z",
+      "language": "python",
+      "lines": 51
+    },
+    "problem:214": {
+      "kind": "problem",
+      "id": "214",
+      "title": "Chain Rule for Composite Functions",
+      "difficulty": "medium",
+      "category": "Calculus",
+      "url": "https://www.deep-ml.com/problems/214",
+      "path": "problems/0214-chain-rule-for-composite-functions",
+      "first_solved_at": "2026-06-29T09:38:34.208Z",
+      "last_pushed_at": "2026-06-29T09:38:34.208Z",
+      "language": "python",
+      "lines": 40
     }
   }
 }
