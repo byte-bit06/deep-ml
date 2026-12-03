@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T03:52:46.652Z",
+  "generated_at": "2026-12-03T03:52:49.753Z",
   "items": {
     "problem:3": {
       "kind": "problem",
@@ -91,6 +91,58 @@
       "last_pushed_at": "2026-06-29T09:38:34.208Z",
       "language": "python",
       "lines": 40
+    },
+    "problem:202": {
+      "kind": "problem",
+      "id": "202",
+      "title": "Jacobian Matrix Calculation",
+      "difficulty": "medium",
+      "category": "Calculus",
+      "url": "https://www.deep-ml.com/problems/202",
+      "path": "problems/0202-jacobian-matrix-calculation",
+      "first_solved_at": "2026-07-03T06:22:44.829Z",
+      "last_pushed_at": "2026-07-03T06:22:44.829Z",
+      "language": "python",
+      "lines": 29
+    },
+    "problem:218": {
+      "kind": "problem",
+      "id": "218",
+      "title": "Compute the Hessian Matrix",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/218",
+      "path": "problems/0218-compute-the-hessian-matrix",
+      "first_solved_at": "2026-07-03T08:23:00.268Z",
+      "last_pushed_at": "2026-07-03T08:23:00.268Z",
+      "language": "python",
+      "lines": 71
+    },
+    "problem:217": {
+      "kind": "problem",
+      "id": "217",
+      "title": "Derivatives of Activation Functions",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/217",
+      "path": "problems/0217-derivatives-of-activation-functions",
+      "first_solved_at": "2026-07-03T08:32:23.958Z",
+      "last_pushed_at": "2026-07-03T08:32:23.958Z",
+      "language": "python",
+      "lines": 31
+    },
+    "problem:219": {
+      "kind": "problem",
+      "id": "219",
+      "title": "Derivative of Softmax",
+      "difficulty": "medium",
+      "category": "Calculus",
+      "url": "https://www.deep-ml.com/problems/219",
+      "path": "problems/0219-derivative-of-softmax",
+      "first_solved_at": "2026-07-03T10:14:08.228Z",
+      "last_pushed_at": "2026-07-03T10:14:08.228Z",
+      "language": "python",
+      "lines": 27
     }
   }
 }
