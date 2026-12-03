@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T03:52:52.598Z",
+  "generated_at": "2026-12-03T03:52:55.348Z",
   "items": {
     "problem:3": {
       "kind": "problem",
@@ -156,6 +156,19 @@
       "last_pushed_at": "2026-07-09T10:49:16.183Z",
       "language": "python",
       "lines": 49
+    },
+    "lab:23": {
+      "kind": "lab",
+      "id": "23",
+      "title": "Train a Binary Classifier",
+      "difficulty": "easy",
+      "category": "Logistic Regression",
+      "url": "https://www.deep-ml.com/labs/23",
+      "path": "labs/0023-train-a-binary-classifier",
+      "first_solved_at": "2026-07-10T11:24:11.966Z",
+      "last_pushed_at": "2026-07-10T11:24:11.966Z",
+      "language": "python",
+      "lines": 12
     }
   }
 }
