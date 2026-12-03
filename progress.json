@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T03:53:00.784Z",
+  "generated_at": "2026-12-03T03:53:03.883Z",
   "items": {
     "problem:3": {
       "kind": "problem",
@@ -234,6 +234,50 @@
       "last_pushed_at": "2026-08-23T12:05:44.190Z",
       "language": "python",
       "lines": 19
+    },
+    "math:1": {
+      "kind": "math",
+      "id": "1",
+      "title": "Derivatives and Gradients",
+      "difficulty": "easy",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/1",
+      "path": "math/0001-derivatives-and-gradients",
+      "first_solved_at": "2026-12-03T03:53:03.880Z",
+      "last_pushed_at": "2026-12-03T03:53:03.880Z"
+    },
+    "math:2": {
+      "kind": "math",
+      "id": "2",
+      "title": "Multivariate Calculus",
+      "difficulty": "medium",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/2",
+      "path": "math/0002-multivariate-calculus",
+      "first_solved_at": "2026-12-03T03:53:03.880Z",
+      "last_pushed_at": "2026-12-03T03:53:03.880Z"
+    },
+    "math:3": {
+      "kind": "math",
+      "id": "3",
+      "title": "Neural Network Derivatives",
+      "difficulty": "medium",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/3",
+      "path": "math/0003-neural-network-derivatives",
+      "first_solved_at": "2026-12-03T03:53:03.880Z",
+      "last_pushed_at": "2026-12-03T03:53:03.880Z"
+    },
+    "math:4": {
+      "kind": "math",
+      "id": "4",
+      "title": "Backpropagation and the Chain Rule",
+      "difficulty": "medium",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/4",
+      "path": "math/0004-backpropagation-and-the-chain-rule",
+      "first_solved_at": "2026-12-03T03:53:03.880Z",
+      "last_pushed_at": "2026-12-03T03:53:03.880Z"
     }
   }
 }
