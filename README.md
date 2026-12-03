@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**17** solved · 16 problems · 1 labs · 0 math · 0 intuition
+**18** solved · 17 problems · 1 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -19,6 +19,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Mode-Dependent Context Window Evaluation](https://www.deep-ml.com/problems/762) | easy | 2026-08-22 | [solution](problems/0762-mode-dependent-context-window-evaluation) |
 | [PUCT Selection Rule for MCTS](https://www.deep-ml.com/problems/977) | easy | 2026-08-22 | [solution](problems/0977-puct-selection-rule-for-mcts) |
 | [Reshape Matrix](https://www.deep-ml.com/problems/3) | easy | 2026-12-03 | [solution](problems/0003-reshape-matrix) |
+| [Birthday Problem Probability](https://www.deep-ml.com/problems/246) | medium | 2026-08-23 | [solution](problems/0246-birthday-problem-probability) |
 | [Build AlphaZero Training Targets from Self-Play](https://www.deep-ml.com/problems/979) | medium | 2026-08-22 | [solution](problems/0979-build-alphazero-training-targets-from-self-play) |
 | [Chain Rule for Composite Functions](https://www.deep-ml.com/problems/214) | medium | 2026-06-29 | [solution](problems/0214-chain-rule-for-composite-functions) |
 | [Compute the Hessian Matrix](https://www.deep-ml.com/problems/218) | medium | 2026-07-03 | [solution](problems/0218-compute-the-hessian-matrix) |
