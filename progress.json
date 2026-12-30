@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T03:53:03.883Z",
+  "generated_at": "2026-12-30T04:49:45.834Z",
   "items": {
     "problem:3": {
       "kind": "problem",
@@ -278,6 +278,19 @@
       "path": "math/0004-backpropagation-and-the-chain-rule",
       "first_solved_at": "2026-12-03T03:53:03.880Z",
       "last_pushed_at": "2026-12-03T03:53:03.880Z"
+    },
+    "intuition:how-wrong": {
+      "kind": "intuition",
+      "id": "how-wrong",
+      "title": "How wrong is the forecast?",
+      "difficulty": "easy",
+      "category": "Learning from mistakes",
+      "url": "https://www.deep-ml.com/intuition/how-wrong",
+      "path": "intuition/how-wrong-how-wrong-is-the-forecast",
+      "first_solved_at": "2026-12-30T04:49:41.259Z",
+      "last_pushed_at": "2026-12-30T04:49:41.259Z",
+      "language": "python",
+      "lines": 12
     }
   }
 }
