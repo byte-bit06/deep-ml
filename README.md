@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**28** solved · 18 problems · 1 labs · 6 math · 3 intuition
+**29** solved · 19 problems · 1 labs · 6 math · 3 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -17,6 +17,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Derivatives of Activation Functions](https://www.deep-ml.com/problems/217) | easy | 2026-07-03 | [solution](problems/0217-derivatives-of-activation-functions) |
 | [Gradient Direction and Magnitude](https://www.deep-ml.com/problems/308) | easy | 2026-06-29 | [solution](problems/0308-gradient-direction-and-magnitude) |
 | [Implement Orthogonal Projection of a Vector onto a Line](https://www.deep-ml.com/problems/66) | easy | 2026-12-30 | [solution](problems/0066-implement-orthogonal-projection-of-a-vector-onto-a-line) |
+| [Linear Regression Using Normal Equation](https://www.deep-ml.com/problems/14) | easy | 2026-12-30 | [solution](problems/0014-linear-regression-using-normal-equation) |
 | [Mode-Dependent Context Window Evaluation](https://www.deep-ml.com/problems/762) | easy | 2026-08-22 | [solution](problems/0762-mode-dependent-context-window-evaluation) |
 | [PUCT Selection Rule for MCTS](https://www.deep-ml.com/problems/977) | easy | 2026-08-22 | [solution](problems/0977-puct-selection-rule-for-mcts) |
 | [Reshape Matrix](https://www.deep-ml.com/problems/3) | easy | 2026-12-03 | [solution](problems/0003-reshape-matrix) |
